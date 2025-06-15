@@ -14,6 +14,3 @@ Spam Filter
 
 # Mod Config (with /commands)
 ## WIP feature
-
-# Blocklists
-## WIP feature

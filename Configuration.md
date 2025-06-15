@@ -13,4 +13,11 @@ Spam Filter
 * Right click ignore -> yes (lets you /ignore someone by right clicking their message in chat)
 
 # Mod Config (with /commands)
-## WIP feature
+
+## Commands:
+- /adblock
+- - /adblock help - Shows a list of commands
+- - /adblock about - Prints the mod version
+- - /adblock config - Shows all config options and their values
+- - - /adblock config (name) - Shows option value and its type
+- - - /adblock config (name) (value) - Sets option (name) to (value)

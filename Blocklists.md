@@ -3,8 +3,10 @@
 ## Syntax/Example blocklist:
 ```
 # lines starting with a hashtag ("#") are a comment and are ignored
-# the next line will make following filters only apply on *.2b2t.org, server ip is interpreted as a regex
-!SERVER *.2b2t.org
+# the next line will make following filters only apply on 2b2t.org servers
+# this includes ALL 2b2t.org servers, including connect.2b2t.org, etc
+# so basically, if the connected server ends with this ip, it gets included
+!SERVER 2b2t.org
 # any line that doesn't start with a "!" or "#" is treated as a filter
 # test your filters using regex101.com, set flavor (left side) to java
 blockthis\(.{2,4}\)#
@@ -17,8 +19,8 @@ update for FastAsyncWorldEdit
 Update at https
 newer plugin version available
 
-# "*" server just means any server
-!SERVER *
+# !SERVER without a server just means any server
+!SERVER 
 employment
 job
 # scary words right

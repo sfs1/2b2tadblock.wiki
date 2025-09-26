@@ -12,6 +12,9 @@ Spam Filter
 * Enable spam filter -> yes
 * Right click ignore -> yes (lets you /ignore someone by right clicking their message in chat)
 
+Debug
+* Just leave it as is unless you know what you're doing. 
+
 # Mod Config (with /commands)
 
 ## Commands:
@@ -21,3 +24,5 @@ Spam Filter
 - - /adblock config - Shows all config options and their values
 - - - /adblock config (name) - Shows option value and its type
 - - - /adblock config (name) (value) - Sets option (name) to (value)
+- - /adblock reload - Reloads the blocklists
+- - /adblock edit - Opens the blocklists file in a text editor
